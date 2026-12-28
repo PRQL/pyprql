@@ -2024,14 +2024,14 @@ files = [
 
 [[package]]
 name = "nox"
-version = "2026.10.20"
+version = "2026.12.24"
 description = "Flexible test automation."
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "nox-2026.10.20-py3-none-any.whl", hash = "sha256:7aff12bb01471f5b087ada34cf0dbe452b02d840593f2e2afecc4bf6e6d6cd3f"},
-    {file = "nox-2026.10.20.tar.gz", hash = "sha256:5da57c009c3dfdd762c068d9079b17966ec967a9eb02cd8ebcf016a946eaf67f"},
+    {file = "nox-2026.12.24-py3-none-any.whl", hash = "sha256:83f3ae4d2b0df02dd15a6c58a5cf205b9ec5a4fd5bb481e48b3e862ba5a9e4ae"},
+    {file = "nox-2026.12.24.tar.gz", hash = "sha256:814d2dd34c989368ceceaf27d08674e341dbbc5bfdc0835a8b782e51692749ef"},
 ]
 
 [package.dependencies]
@@ -2040,9 +2040,9 @@ attrs = ">=24.1"
 colorlog = ">=6.6,<7"
 dependency-groups = ">=1.1"
 humanize = ">=4"
-packaging = ">=22"
+packaging = ">=26.1"
 platformdirs = ">=2"
-python-discovery = ">=1"
+python-discovery = ">=1.1"
 tomli = {version = ">=1.1", markers = "python_version < \"3.11\""}
 virtualenv = [
     {version = ">=20.15", markers = "python_version < \"3.15\""},
@@ -4132,4 +4132,4 @@ polars = ["polars"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.10"
-content-hash = "82283f701b76d477fa24af15158c73e4604b523d4e55fab199bcb0e807ac65fb"
+content-hash = "15dd1247717ffe049dd83f304f0414325ada299277c3aa51feca4274aba56ed5"
